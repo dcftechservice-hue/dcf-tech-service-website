@@ -1520,3 +1520,1028 @@ body {
 /* ======================================================
    END OF SOFTWARE PAGE CSS
 ====================================================== */
+
+
+/* =========================================================
+   53. ABOUT PAGE - MAIN SETTINGS
+========================================================= */
+
+.about-page {
+  width: 100%;
+  background: #eeeeee;
+  color: #252525;
+  padding-bottom: 55px;
+}
+
+.about-page * {
+  box-sizing: border-box;
+}
+
+.about-eyebrow {
+  margin: 0 0 12px;
+  color: #777777;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================================
+   54. ABOUT PAGE - INTRODUCTION HERO
+========================================================= */
+
+.about-hero {
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 25px;
+  background: #333333;
+  color: #ffffff;
+  text-align: center;
+}
+
+.about-hero__content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.about-hero .about-eyebrow {
+  color: #c5c5c5;
+}
+
+.about-hero h1 {
+  margin: 0 0 20px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+}
+
+.about-hero p:last-child {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #e0e0e0;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   55. ABOUT PAGE - GENERAL SECTIONS
+========================================================= */
+
+.about-section {
+  width: calc(100% - 40px);
+  max-width: 1150px;
+  margin: 45px auto;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.about-section--grey {
+  background: #e4e4e4;
+  border-color: #d2d2d2;
+}
+
+.about-section__heading {
+  max-width: 800px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.about-section__heading h2 {
+  margin: 0 0 14px;
+  color: #292929;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.about-section__heading > p:last-child {
+  margin: 0;
+  color: #666666;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   56. ABOUT PAGE - WHO WE ARE
+========================================================= */
+
+.about-intro-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  background: #f3f3f3;
+  border-left: 5px solid #555555;
+  border-radius: 4px;
+}
+
+.about-intro-card p {
+  margin: 0 0 17px;
+  color: #555555;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.about-intro-card p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   57. ABOUT PAGE - SERVICE CARDS
+========================================================= */
+
+.about-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-service-card {
+  min-height: 175px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #d7d7d7;
+  border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.08);
+}
+
+.about-service-card h3 {
+  margin: 0 0 13px;
+  color: #333333;
+  font-size: 1.15rem;
+}
+
+.about-service-card p {
+  margin: 0;
+  color: #666666;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   58. ABOUT PAGE - OUR APPROACH
+========================================================= */
+
+.about-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-principle-card {
+  padding: 25px;
+  background: #eeeeee;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+}
+
+.about-principle-card h3 {
+  margin: 0 0 13px;
+  color: #333333;
+  font-size: 1.15rem;
+}
+
+.about-principle-card p {
+  margin: 0;
+  color: #666666;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   59. ABOUT PAGE - CONTACT CALLOUT
+========================================================= */
+
+.about-contact {
+  width: calc(100% - 40px);
+  max-width: 1150px;
+  margin: 45px auto 0;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  background: #333333;
+  color: #ffffff;
+  border-radius: 8px;
+}
+
+.about-contact > div {
+  max-width: 720px;
+}
+
+.about-contact .about-eyebrow {
+  color: #c5c5c5;
+}
+
+.about-contact h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.about-contact p:last-child {
+  margin: 0;
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+.about-contact__button {
+  flex-shrink: 0;
+  display: inline-block;
+  padding: 14px 28px;
+  background: #ffffff;
+  color: #333333;
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.about-contact__button:hover {
+  background: #dcdcdc;
+  color: #222222;
+}
+
+
+/* =========================================================
+   60. ABOUT PAGE - TABLET LAYOUT
+========================================================= */
+
+@media (max-width: 850px) {
+  .about-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-principles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* =========================================================
+   61. ABOUT PAGE - MOBILE LAYOUT
+========================================================= */
+
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 270px;
+    padding: 45px 20px;
+  }
+
+  .about-section {
+    width: calc(100% - 24px);
+    margin: 25px auto;
+    padding: 25px 18px;
+  }
+
+  .about-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-service-card {
+    min-height: auto;
+  }
+
+  .about-intro-card {
+    padding: 22px 18px;
+  }
+
+  .about-contact {
+    width: calc(100% - 24px);
+    margin-top: 25px;
+    padding: 28px 22px;
+  }
+
+  .about-contact__button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/*  */
+
+
+/* =========================================================
+   62. SOCIALS PAGE - MAIN SETTINGS
+========================================================= */
+
+.socials-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 20px 45px;
+  background: #eeeeee;
+  color: #252525;
+}
+
+.socials-page * {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   63. SOCIALS PAGE - PAGE HEADING
+========================================================= */
+
+.socials-heading {
+  max-width: 1150px;
+  margin: 0 auto 25px;
+  padding: 10px 5px;
+}
+
+.socials-heading h1 {
+  margin: 0 0 8px;
+  color: #292929;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.socials-heading p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   64. SOCIALS PAGE - GENERAL SECTIONS
+========================================================= */
+
+.socials-section {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto 25px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.socials-section--grey {
+  background: #e4e4e4;
+  border-color: #d2d2d2;
+}
+
+.socials-section__heading {
+  margin: 0 auto 22px;
+  text-align: left;
+}
+
+.socials-section__heading h2 {
+  margin: 0 0 8px;
+  color: #292929;
+  font-size: 1.6rem;
+}
+
+.socials-section__heading p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   65. SOCIALS PAGE - FEATURED ACCOUNT
+========================================================= */
+
+.socials-featured-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 850px;
+}
+
+.social-card--featured {
+  min-height: 210px;
+  background: #f0f0f0;
+  border: 2px solid #c8c8c8;
+}
+
+
+/* =========================================================
+   66. SOCIALS PAGE - OTHER ACCOUNTS
+========================================================= */
+
+.socials-other-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.social-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 210px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #d7d7d7;
+  border-radius: 7px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.social-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.social-card__status {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 5px 10px;
+  background: #dddddd;
+  color: #444444;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.social-card h3 {
+  margin: 0 0 10px;
+  color: #292929;
+  font-size: 1.5rem;
+}
+
+.social-card p {
+  margin: 0 0 15px;
+  color: #666666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.social-card__username {
+  margin-bottom: 16px;
+  color: #555555;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+
+/* =========================================================
+   67. SOCIALS PAGE - ACCOUNT BUTTONS
+========================================================= */
+
+.social-card__button {
+  display: inline-block;
+  margin-top: auto;
+  padding: 11px 20px;
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.social-card__button:hover {
+  background: #ffffff;
+  color: #333333;
+}
+
+.social-card__placeholder {
+  display: inline-block;
+  margin-top: auto;
+  padding: 10px 0;
+  color: #888888;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+
+/* =========================================================
+   68. SOCIALS PAGE - CLOSING MESSAGE
+========================================================= */
+
+.socials-footer {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 25px 30px;
+  background: #333333;
+  color: #ffffff;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.socials-footer h2 {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.socials-footer p {
+  margin: 0;
+  color: #dddddd;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   69. SOCIALS PAGE - RESPONSIVE LAYOUT
+========================================================= */
+
+@media (max-width: 700px) {
+  .socials-page {
+    padding: 20px 12px 30px;
+  }
+
+  .socials-heading {
+    margin-bottom: 18px;
+  }
+
+  .socials-section {
+    margin-bottom: 18px;
+    padding: 22px 18px;
+  }
+
+  .socials-other-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .social-card {
+    min-height: auto;
+    padding: 21px;
+  }
+
+  .socials-footer {
+    padding: 22px 18px;
+  }
+}
+
+/*  */
+
+
+/* =========================================================
+   70. CONTACT PAGE - MAIN SETTINGS
+========================================================= */
+
+.contact-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 20px 45px;
+  background: #eeeeee;
+  color: #252525;
+}
+
+.contact-page * {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   71. CONTACT PAGE - PAGE HEADING
+========================================================= */
+
+.contact-heading {
+  max-width: 1150px;
+  margin: 0 auto 25px;
+}
+
+.contact-heading h1 {
+  margin: 0 0 8px;
+  color: #292929;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.contact-heading p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   72. CONTACT PAGE - CONTACT DETAILS LAYOUT
+========================================================= */
+
+.contact-details {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  max-width: 1150px;
+  margin: 0 auto 25px;
+}
+
+
+/* =========================================================
+   73. CONTACT PAGE - CONTACT CARDS
+========================================================= */
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-height: 135px;
+  padding: 25px 30px;
+  background: #ffffff;
+  border: 1px solid #d7d7d7;
+  border-left: 5px solid #555555;
+  border-radius: 6px;
+  transition: box-shadow 0.2s ease;
+}
+
+.contact-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.contact-card--facebook {
+  border-left-color: #777777;
+}
+
+.contact-card__information {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-card__information h2 {
+  margin: 0 0 6px;
+  color: #292929;
+  font-size: 1.25rem;
+}
+
+.contact-card__value {
+  margin: 0 0 7px;
+  color: #333333;
+  font-size: 1.1rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.contact-card__description {
+  margin: 0;
+  color: #777777;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   74. CONTACT PAGE - ACTION BUTTONS
+========================================================= */
+
+.contact-card__button {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 12px 22px;
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.contact-card__button:hover {
+  background: #ffffff;
+  color: #333333;
+}
+
+.contact-card__placeholder {
+  flex-shrink: 0;
+  color: #888888;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+
+/* =========================================================
+   75. CONTACT PAGE - CLOSING NOTE
+========================================================= */
+
+.contact-note {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 25px 30px;
+  background: #333333;
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+.contact-note h2 {
+  margin: 0 0 9px;
+  font-size: 1.4rem;
+}
+
+.contact-note p {
+  margin: 0;
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   76. CONTACT PAGE - MOBILE LAYOUT
+========================================================= */
+
+@media (max-width: 650px) {
+  .contact-page {
+    padding: 20px 12px 30px;
+  }
+
+  .contact-heading {
+    margin-bottom: 20px;
+  }
+
+  .contact-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    padding: 22px;
+  }
+
+  .contact-card__button {
+    width: 100%;
+  }
+
+  .contact-note {
+    padding: 22px;
+  }
+}
+
+/* */
+
+
+
+
+
+/* =========================================================
+   77. SUPPORT PAGE - MAIN SETTINGS
+========================================================= */
+
+.support-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 25px 20px 45px;
+  background: #eeeeee;
+  color: #252525;
+}
+
+.support-page * {
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   78. SUPPORT PAGE - PAGE HEADING
+========================================================= */
+
+.support-heading {
+  max-width: 900px;
+  margin: 0 auto 25px;
+}
+
+.support-heading h1 {
+  margin: 0 0 8px;
+  color: #292929;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.support-heading p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   79. SUPPORT PAGE - FORM CONTAINER
+========================================================= */
+
+.support-form-section {
+  max-width: 900px;
+  margin: 0 auto 25px;
+  padding: 35px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+}
+
+.support-form-heading {
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.support-form-heading h2 {
+  margin: 0 0 9px;
+  color: #292929;
+  font-size: 1.6rem;
+}
+
+.support-form-heading p {
+  margin: 0;
+  color: #666666;
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   80. SUPPORT PAGE - FORM LAYOUT
+========================================================= */
+
+.support-form {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.support-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.support-form__field label {
+  color: #333333;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.support-form__field label span {
+  color: #888888;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   81. SUPPORT PAGE - INPUTS
+========================================================= */
+
+.support-form__field input,
+.support-form__field textarea {
+  width: 100%;
+  padding: 13px 15px;
+  background: #f8f8f8;
+  color: #252525;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.support-form__field input {
+  min-height: 46px;
+}
+
+.support-form__field textarea {
+  min-height: 190px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.support-form__field input:focus,
+.support-form__field textarea:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #555555;
+}
+
+.support-form__field input::placeholder,
+.support-form__field textarea::placeholder {
+  color: #999999;
+}
+
+.support-form__hint {
+  color: #888888;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   82. SUPPORT PAGE - SUBMIT BUTTON
+========================================================= */
+
+.support-form__submit {
+  width: 100%;
+  min-height: 50px;
+  padding: 13px 22px;
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid #333333;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.support-form__submit:hover {
+  background: #ffffff;
+  color: #333333;
+}
+
+
+/* =========================================================
+   83. SUPPORT PAGE - SUBMISSION NOTICE
+========================================================= */
+
+.support-form__notice {
+  padding: 20px;
+  background: #eeeeee;
+  border: 1px solid #cccccc;
+  border-left: 5px solid #555555;
+  border-radius: 5px;
+}
+
+.support-form__notice strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333333;
+}
+
+.support-form__notice p {
+  margin: 0 0 12px;
+  color: #555555;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.support-form__notice a {
+  color: #333333;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+
+/* =========================================================
+   84. SUPPORT PAGE - ADDITIONAL INFORMATION
+========================================================= */
+
+.support-note {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px 30px;
+  background: #333333;
+  color: #ffffff;
+  border-radius: 6px;
+}
+
+.support-note h2 {
+  margin: 0 0 9px;
+  font-size: 1.4rem;
+}
+
+.support-note p {
+  margin: 0;
+  color: #dddddd;
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   85. SUPPORT PAGE - MOBILE LAYOUT
+========================================================= */
+
+@media (max-width: 650px) {
+  .support-page {
+    padding: 20px 12px 30px;
+  }
+
+  .support-heading {
+    margin-bottom: 20px;
+  }
+
+  .support-form-section {
+    padding: 23px 18px;
+  }
+
+  .support-form-heading h2 {
+    font-size: 1.4rem;
+  }
+
+  .support-form__field textarea {
+    min-height: 160px;
+  }
+
+  .support-note {
+    padding: 22px;
+  }
+}
