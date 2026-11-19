@@ -1,5 +1,6 @@
 
 const navigation = [
+  { name: "Home", href: "/" },
   { name: "All Services", href: "/AllServices" },
   { name: "Repairs", href: "/Repairs" },
   { name: "Software", href: "/Software" },
@@ -67,11 +68,13 @@ export default function About() {
       {/* HEADER / BANNER */}
       <header className="site-header">
         <div className="brand">
-          <img
-            src="/img/DCF_logo.png"
-            alt="DCF Tech Service logo"
-            className="site-logo"
-          />
+          <a href="/" aria-label="Go to homepage">
+            <img
+              src="/img/DCF_logo.png"
+              alt="DCF Tech Service logo"
+              className="site-logo"
+            />
+          </a>
         </div>
       </header>
 

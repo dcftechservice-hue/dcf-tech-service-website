@@ -1,5 +1,6 @@
 
 const navigation = [
+  { name: "Home", href: "/" },
   { name: "All Services", href: "/AllServices" },
   { name: "Repairs", href: "/Repairs" },
   { name: "Software", href: "/Software" },
@@ -12,7 +13,15 @@ const navigation = [
 
 // ======================================================
 // SERVICE CATEGORY DATA
-// Add an image path and page link to each service later.
+//
+// Add the image filename only.
+// Images are automatically loaded from:
+// public/img/AllServicesImg/
+//
+// Example:
+// image: "screen-replacement.jpg"
+//
+// Leave image as "" if you haven't added an image yet.
 // ======================================================
 
 const serviceCategories = [
@@ -134,6 +143,7 @@ const serviceCategories = [
 // ======================================================
 // SERVICE TILE
 // The entire tile becomes a link when an href is added.
+// Images automatically use the AllServicesImg folder.
 // ======================================================
 
 function ServiceTile({
@@ -150,11 +160,18 @@ function ServiceTile({
     <>
       <div
         className="service-tile__image"
-        style={
-          service.image
-            ? { backgroundImage: `url("${service.image}")` }
-            : undefined
-        }
+        style={{
+          width: "100%",
+          height: "auto",
+          aspectRatio: "1 / 1",
+          backgroundColor: "#e5e5e5",
+          backgroundImage: service.image
+            ? `url("/img/AllServicesImg/${service.image}")`
+            : "none",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
       />
 
       <div className="service-tile__overlay">
@@ -215,11 +232,13 @@ export default function AllServices() {
       {/* HEADER */}
       <header className="site-header">
         <div className="brand">
-          <img
-            src="/img/DCF_logo.png"
-            alt="DCF Tech Service logo"
-            className="site-logo"
-          />
+          <a href="/" aria-label="Go to homepage">
+            <img
+              src="/img/DCF_logo.png"
+              alt="DCF Tech Service logo"
+              className="site-logo"
+            />
+          </a>
         </div>
       </header>
 
