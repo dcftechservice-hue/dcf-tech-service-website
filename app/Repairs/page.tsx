@@ -54,13 +54,59 @@ const repairTypes = [
 export default function Repairs() {
   const [contactMethod, setContactMethod] = useState("email");
   const [message, setMessage] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  // ======================================================
+  // SEND REPAIR REQUEST TO WEB3FORMS
+  // ======================================================
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    setMessage(
-      "The repair request form is ready, but email submission has not been connected yet."
-    );
+    if (isSubmitting) return;
+
+    const form = event.currentTarget;
+    const formData = new FormData(form);
+
+    formData.append("subject", "New Repair Request - DCF Tech Service");
+    formData.append("from_name", "DCF Tech Service Website");
+
+    const formDataObject = Object.fromEntries(formData.entries());
+
+    setIsSubmitting(true);
+    setMessage("Sending your repair request...");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(formDataObject),
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        setMessage(
+          "Your repair request has been sent successfully. We'll be in touch soon."
+        );
+
+        form.reset();
+        setContactMethod("email");
+      } else {
+        setMessage(
+          result.message || "Something went wrong. Please try again."
+        );
+      }
+    } catch {
+      setMessage(
+        "Unable to send your request right now. Please try again later."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -185,6 +231,21 @@ export default function Repairs() {
             className="repair-form"
             onSubmit={handleSubmit}
           >
+            {/* WEB3FORMS DETAILS */}
+
+            <input
+              type="hidden"
+              name="access_key"
+              value="91cbe709-99da-45a8-81bc-51d4ad9e1cbf"
+            />
+
+            <input
+              type="checkbox"
+              name="botcheck"
+              style={{ display: "none" }}
+              tabIndex={-1}
+              autoComplete="off"
+            />
 
             {/* CUSTOMER DETAILS */}
 
@@ -354,8 +415,8 @@ export default function Repairs() {
             {/* FORM SUBMISSION */}
 
             <div className="repair-form__submit">
-              <button type="submit">
-                Send Repair Request
+              <button type="submit" disabled={isSubmitting}>
+                {isSubmitting ? "Sending..." : "Send Repair Request"}
               </button>
 
               {message && (

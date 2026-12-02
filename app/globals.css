@@ -33,7 +33,7 @@ body {
   width: 100%;
   height: 160px;
 
-  background-image: url("/img/DCF_Banner8.png");
+  background-image: url("/img/DCF_Banner11.png");
   background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
@@ -303,12 +303,6 @@ body {
 
 
 
-/* =========================================================
-   ALL SERVICES PAGE
-   Everything below controls ONLY the All Services page.
-   ========================================================= */
-
-
 
 /* ======================================================
    14. ALL SERVICES PAGE
@@ -348,7 +342,7 @@ body {
 .services-subnav {
   width: fit-content;
   max-width: 100%;
-  margin: 0 auto 50px;
+  margin: 0 auto 45px;
   padding: 12px 18px;
   display: flex;
   flex-wrap: wrap;
@@ -380,21 +374,24 @@ body {
 
 /* ======================================================
    17. SERVICE CATEGORY LAYOUT
-   Scroll offset keeps the category heading visible.
 ====================================================== */
 
 .services-categories {
   width: 100%;
-  max-width: 1450px;
+  max-width: 1250px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 65px;
+  gap: 40px;
 }
 
 .services-category {
   width: 100%;
   scroll-margin-top: 35px;
+  padding: 25px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
 }
 
 
@@ -403,182 +400,86 @@ body {
 ====================================================== */
 
 .services-category h2 {
-  margin: 0 0 22px;
+  margin: 0 0 20px;
+  padding-bottom: 14px;
   color: #333;
-  font-size: 28px;
+  font-size: 25px;
   font-weight: 600;
+  border-bottom: 1px solid #dedede;
 }
 
 
 /* ======================================================
-   19. SERVICE TILE GRID
+   19. SERVICE OPTIONS GRID
 ====================================================== */
 
 .services-grid {
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
 }
 
 
 /* ======================================================
-   20. SERVICE TILE BASE
+   20. SERVICE OPTION LINKS
 ====================================================== */
 
-.service-tile {
-  position: relative;
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  overflow: hidden;
-  background: #cfcfcf;
-  border-radius: 7px;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
-  color: inherit;
+.service-option {
+  min-height: 58px;
+  padding: 14px 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  color: #444;
+  background: #f0f0f0;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 500;
   text-decoration: none;
-}
-
-
-/* ======================================================
-   21. SERVICE TILE IMAGE
-====================================================== */
-
-.service-tile__image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  background-color: #cfcfcf;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  transition: transform 0.35s ease;
-}
-
-.service-tile:hover .service-tile__image {
-  transform: scale(1.04);
-}
-
-
-/* ======================================================
-   22. SERVICE TILE BOTTOM BAR
-   CSS Grid centres the title in the exact middle.
-====================================================== */
-
-.service-tile__overlay {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 62px;
-  padding: 5px 15px;
-  display: grid;
-  grid-template-rows: 1fr;
-  place-items: center;
-  overflow: hidden;
-  background: rgba(75, 75, 75, 0.92);
-  text-align: center;
   transition:
-    height 0.3s ease,
-    background 0.3s ease,
-    padding 0.3s ease;
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
-
-/* ======================================================
-   23. SERVICE TILE TITLE
-====================================================== */
-
-.service-tile__overlay h3 {
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  display: block;
+.service-option:hover {
   color: #fff;
-  font-size: 17px;
-  font-weight: 600;
-  line-height: 1.3;
-  text-align: center;
+  background: #444;
+  border-color: #444;
 }
 
 
 /* ======================================================
-   24. SERVICE TILE DESCRIPTION
+   21. SERVICE OPTION ARROW
 ====================================================== */
 
-.service-tile__overlay p {
-  max-width: 95%;
-  margin: 0;
-  color: #fff;
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.6;
-  opacity: 0;
-  visibility: hidden;
-  transition:
-    opacity 0.2s ease,
-    visibility 0.2s ease;
-}
-
-
-/* ======================================================
-   25. SERVICE TILE HOVER EFFECT
-====================================================== */
-
-.service-tile:hover .service-tile__overlay {
-  height: 100%;
-  padding: 25px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background: rgba(45, 45, 45, 0.94);
-}
-
-.service-tile:hover .service-tile__overlay h3 {
-  margin-bottom: 15px;
+.service-option__arrow {
+  flex-shrink: 0;
   font-size: 20px;
+  line-height: 1;
+  transition: transform 0.2s ease;
 }
 
-.service-tile:hover .service-tile__overlay p {
-  opacity: 1;
-  visibility: visible;
+.service-option:hover .service-option__arrow {
+  transform: translateX(4px);
 }
 
 
 /* ======================================================
-   26. SERVICE TILE KEYBOARD ACCESSIBILITY
+   22. SERVICE OPTION KEYBOARD ACCESSIBILITY
 ====================================================== */
 
-.service-tile:focus-visible {
+.service-option:focus-visible {
   outline: 3px solid #333;
-  outline-offset: 4px;
-}
-
-.service-tile:focus-visible .service-tile__overlay {
-  height: 100%;
-  padding: 25px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  background: rgba(45, 45, 45, 0.94);
-}
-
-.service-tile:focus-visible .service-tile__overlay h3 {
-  margin-bottom: 15px;
-  font-size: 20px;
-}
-
-.service-tile:focus-visible .service-tile__overlay p {
-  opacity: 1;
-  visibility: visible;
+  outline-offset: 3px;
 }
 
 
 /* ======================================================
-   27. TABLET LAYOUT
+   23. TABLET LAYOUT
 ====================================================== */
 
 @media (max-width: 950px) {
@@ -597,7 +498,7 @@ body {
 
 
 /* ======================================================
-   28. MOBILE LAYOUT
+   24. MOBILE LAYOUT
 ====================================================== */
 
 @media (max-width: 550px) {
@@ -620,21 +521,27 @@ body {
   }
 
   .services-categories {
-    gap: 45px;
+    gap: 25px;
+  }
+
+  .services-category {
+    padding: 18px;
   }
 
   .services-category h2 {
-    margin-bottom: 17px;
-    font-size: 23px;
+    margin-bottom: 16px;
+    font-size: 21px;
   }
 
   .services-grid {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 10px;
   }
 
-  .service-tile__overlay h3 {
-    font-size: 18px;
+  .service-option {
+    min-height: 54px;
+    padding: 13px;
+    font-size: 14px;
   }
 }
 
@@ -2543,5 +2450,360 @@ body {
 
   .support-note {
     padding: 22px;
+  }
+}
+
+/* TEMP STORE PAGE */
+
+
+/* =========================================
+   STORE PAGE - COMING SOON
+========================================= */
+
+.store-page {
+  min-height: 100vh;
+  background-color: #eeeeee;
+}
+
+.store-coming-soon {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+.store-coming-soon__content {
+  width: 100%;
+  max-width: 750px;
+  padding: 65px 45px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.store-coming-soon__content h1 {
+  margin: 0 0 25px;
+  color: #333333;
+  font-size: 36px;
+}
+
+.store-coming-soon__content p {
+  margin: 0 0 18px;
+  color: #666666;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.store-coming-soon__button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 30px;
+  background-color: #444444;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.store-coming-soon__button:hover {
+  background-color: #222222;
+}
+
+/* STORE PAGE - MOBILE */
+@media (max-width: 600px) {
+  .store-coming-soon__content {
+    padding: 45px 25px;
+  }
+
+  .store-coming-soon__content h1 {
+    font-size: 28px;
+  }
+
+  .store-coming-soon__content p {
+    font-size: 15px;
+  }
+}
+
+
+
+
+
+/* =========================================
+   SERVICE REQUEST PAGE
+========================================= */
+
+.service-request-page {
+  min-height: 100vh;
+  padding: 45px 20px 80px;
+  background-color: #eeeeee;
+}
+
+.service-request-intro {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.service-request-intro h1 {
+  margin-bottom: 15px;
+  color: #333333;
+  font-size: 36px;
+}
+
+.service-request-intro p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.service-request-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.service-request-form {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.service-request-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.service-request-section h2 {
+  margin: 0;
+  padding-bottom: 12px;
+  color: #333333;
+  font-size: 22px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.service-request-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-request-field label {
+  color: #444444;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.service-request-field input,
+.service-request-field select,
+.service-request-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  color: #333333;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.service-request-field input:focus,
+.service-request-field select:focus,
+.service-request-field textarea:focus {
+  outline: none;
+  border-color: #666666;
+}
+
+.service-request-field textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.service-request-submit {
+  padding: 15px 25px;
+  color: #ffffff;
+  background-color: #444444;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.service-request-submit:hover {
+  background-color: #222222;
+}
+
+.service-request-message {
+  margin: 0;
+  padding: 12px;
+  color: #444444;
+  background-color: #eeeeee;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.service-request-note {
+  margin: -15px 0 0;
+  color: #777777;
+  font-size: 13px;
+}
+
+/* SERVICE REQUEST - MOBILE */
+@media (max-width: 600px) {
+  .service-request-page {
+    padding: 30px 15px 50px;
+  }
+
+  .service-request-form-container {
+    padding: 25px 18px;
+  }
+
+  .service-request-intro h1 {
+    font-size: 29px;
+  }
+
+  .service-request-section h2 {
+    font-size: 20px;
+  }
+}
+
+
+/* =========================================
+   GLOBAL WEBSITE FOOTER
+   Appears automatically on every page.
+========================================= */
+
+.site-footer {
+  width: 100%;
+  margin-top: auto;
+  background-color: #292929;
+  color: #ffffff;
+}
+
+/* FOOTER MAIN CONTENT */
+
+.site-footer__content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 55px 40px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr 1fr 1.2fr;
+  gap: 35px;
+}
+
+.site-footer__column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.site-footer__column h2 {
+  margin: 0 0 15px;
+  font-size: 23px;
+  color: #ffffff;
+}
+
+.site-footer__column h3 {
+  margin: 0 0 18px;
+  font-size: 17px;
+  color: #ffffff;
+}
+
+.site-footer__column p {
+  margin: 0;
+  max-width: 260px;
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* FOOTER LINKS */
+
+.site-footer__column ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.site-footer__column li {
+  margin: 0;
+}
+
+.site-footer__column a {
+  color: #cccccc;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer__column a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* FOOTER BOTTOM BAR */
+
+.site-footer__bottom {
+  padding: 20px;
+  background-color: #202020;
+  border-top: 1px solid #444444;
+  text-align: center;
+}
+
+.site-footer__bottom p {
+  margin: 0;
+  color: #aaaaaa;
+  font-size: 13px;
+}
+
+/* FOOTER - TABLET */
+
+@media (max-width: 1000px) {
+  .site-footer__content {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px;
+  }
+}
+
+/* FOOTER - MOBILE */
+
+@media (max-width: 600px) {
+  .site-footer__content {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 40px 22px;
+    gap: 35px 20px;
+  }
+
+  .site-footer__business {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer__column h2 {
+    font-size: 21px;
+  }
+
+  .site-footer__column h3 {
+    font-size: 16px;
+  }
+
+  .site-footer__column a {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  .site-footer__bottom {
+    padding: 18px 12px;
   }
 }

@@ -17,17 +17,60 @@ const navigation = [
 
 export default function Support() {
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState("");
 
   // =========================================================
-  // HANDLE FORM SUBMISSION
-  // Email integration will be added later.
+  // HANDLE FORM SUBMISSION - WEB3FORMS
   // =========================================================
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
-    setSubmitted(true);
-    event.currentTarget.reset();
+    setIsSubmitting(true);
+    setSubmitted(false);
+    setError("");
+
+    const form = event.currentTarget;
+
+    try {
+      const formData = new FormData(form);
+
+      formData.append(
+        "subject",
+        "New Support Request - DCF Tech Service"
+      );
+
+      formData.append("from_name", "DCF Tech Service Website");
+
+      const formDataObject = Object.fromEntries(formData.entries());
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(formDataObject),
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        setSubmitted(true);
+        form.reset();
+      } else {
+        setError(
+          "Sorry, there was a problem submitting your request. Please try again."
+        );
+      }
+    } catch {
+      setError(
+        "Sorry, something went wrong. Please check your connection and try again."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -82,6 +125,21 @@ export default function Support() {
             className="support-form"
             onSubmit={handleSubmit}
           >
+            {/* WEB3FORMS SETTINGS */}
+            <input
+              type="hidden"
+              name="access_key"
+              value="91cbe709-99da-45a8-81bc-51d4ad9e1cbf"
+            />
+
+            <input
+              type="checkbox"
+              name="botcheck"
+              style={{ display: "none" }}
+              tabIndex={-1}
+              autoComplete="off"
+            />
+
             {/* CUSTOMER NAME */}
             <div className="support-form__field">
               <label htmlFor="support-name">Full Name *</label>
@@ -130,7 +188,7 @@ export default function Support() {
               <label htmlFor="support-subject">Subject *</label>
               <input
                 id="support-subject"
-                name="subject"
+                name="enquiry_subject"
                 type="text"
                 placeholder="Briefly describe what you need help with"
                 maxLength={150}
@@ -161,23 +219,35 @@ export default function Support() {
             <button
               type="submit"
               className="support-form__submit"
+              disabled={isSubmitting}
             >
-              Submit Support Request
+              {isSubmitting
+                ? "Submitting..."
+                : "Submit Support Request"}
             </button>
 
-            {/* SUBMISSION MESSAGE */}
+            {/* SUCCESS MESSAGE */}
             {submitted && (
               <div
                 className="support-form__notice"
                 role="status"
               >
-                <strong>Your form is working!</strong>
+                <strong>Support request submitted successfully!</strong>
                 <p>
-                  Email submission has not been connected yet.
-                  Your request has not been sent. Please contact us
-                  directly using the details on our Contact page
-                  for the time being.
+                  Thank you for contacting DCF Tech Service.
+                  We have received your request and will be in touch.
                 </p>
+              </div>
+            )}
+
+            {/* ERROR MESSAGE */}
+            {error && (
+              <div
+                className="support-form__notice"
+                role="alert"
+              >
+                <strong>Submission unsuccessful</strong>
+                <p>{error}</p>
                 <a href="/Contact">View Contact Details</a>
               </div>
             )}
