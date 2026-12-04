@@ -28,7 +28,13 @@ export default function CookiePolicy() {
       </header>
 
       <nav className="navigation">
-        <div className="navigation__links">
+        <div
+          className="navigation__links"
+          style={{
+            paddingLeft: "25px",
+            paddingRight: "25px",
+          }}
+        >
           {navigation.map((item) => (
             <a key={item.name} href={item.href}>
               {item.name}
