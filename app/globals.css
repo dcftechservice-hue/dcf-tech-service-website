@@ -2813,18 +2813,20 @@ body {
 }
 
 
+
 /* ======================================================
    PRIVACY POLICY PAGE
 ====================================================== */
 
-.policy-page {
+.privacy-policy-page {
   width: 100%;
   min-height: 100vh;
   padding: 45px 25px 70px;
   background: #f1f1f1;
+  box-sizing: border-box;
 }
 
-.policy-page__content {
+.privacy-policy-page__content {
   width: 100%;
   max-width: 1000px;
   margin: 0 auto;
@@ -2832,66 +2834,119 @@ body {
   background: #ffffff;
   border-radius: 6px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
 }
 
-.policy-page h1 {
+.privacy-policy-page h1 {
   margin: 0 0 8px;
   font-size: 34px;
   color: #292929;
 }
 
-.policy-page__updated {
+.privacy-policy-page__updated {
   margin-bottom: 30px;
   color: #777;
   font-size: 14px;
 }
 
-.policy-page h2 {
+.privacy-policy-page h2 {
   margin: 32px 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e8e8e8;
   font-size: 21px;
   color: #292929;
 }
 
-.policy-page p,
-.policy-page li {
+.privacy-policy-page p,
+.privacy-policy-page li {
   color: #555;
   font-size: 15px;
   line-height: 1.8;
 }
 
-.policy-page ul {
+.privacy-policy-page p {
+  margin: 0 0 16px;
+}
+
+.privacy-policy-page ul {
   padding-left: 25px;
   margin: 12px 0 20px;
 }
 
-.policy-page a {
+.privacy-policy-page li {
+  margin-bottom: 8px;
+}
+
+.privacy-policy-page a {
   color: #333;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.policy-page a:hover {
+.privacy-policy-page a:hover {
   color: #777;
 }
 
+
+/* ======================================================
+   PRIVACY POLICY NAVIGATION
+====================================================== */
+
+/* ======================================================
+   PRIVACY POLICY NAVIGATION
+====================================================== */
+
+.privacy-policy-layout .navigation {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.privacy-policy-layout .navigation__links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  width: max-content;
+  min-width: 100%;
+  height: 100%;
+  padding-left: 25px;
+  padding-right: 25px;
+  box-sizing: border-box;
+}
+
 @media (max-width: 650px) {
-  .policy-page {
+  .privacy-policy-layout .navigation__links {
+    gap: 25px;
+  }
+}
+
+
+/* ======================================================
+   PRIVACY POLICY MOBILE LAYOUT
+====================================================== */
+
+@media (max-width: 650px) {
+  .privacy-policy-page {
     padding: 25px 12px 45px;
   }
 
-  .policy-page__content {
+  .privacy-policy-page__content {
     padding: 28px 22px;
   }
 
-  .policy-page h1 {
+  .privacy-policy-page h1 {
     font-size: 28px;
   }
 
-  .policy-page h2 {
+  .privacy-policy-page h2 {
+    margin-top: 27px;
     font-size: 19px;
   }
+
+  .privacy-policy-layout .navigation__links {
+    gap: 25px;
+  }
 }
-/*  */
+
 
 
 
@@ -2903,14 +2958,15 @@ body {
    COOKIE POLICY PAGE
 ====================================================== */
 
-.policy-page {
+.cookie-policy-page {
   width: 100%;
   min-height: 100vh;
   padding: 45px 25px 70px;
   background: #f1f1f1;
+  box-sizing: border-box;
 }
 
-.policy-page__content {
+.cookie-policy-page__content {
   width: 100%;
   max-width: 1000px;
   margin: 0 auto;
@@ -2918,47 +2974,171 @@ body {
   background: #ffffff;
   border-radius: 6px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
 }
 
-.policy-page h1 {
+.cookie-policy-page h1 {
   margin: 0 0 8px;
   font-size: 34px;
   color: #292929;
 }
 
-.policy-page__updated {
-  margin-bottom: 30px;
+.cookie-policy-page__updated {
+  margin: 0 0 30px;
   color: #777;
   font-size: 14px;
 }
 
-.policy-page h2 {
+.cookie-policy-page h2 {
   margin: 32px 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e8e8e8;
   font-size: 21px;
   color: #292929;
 }
 
-.policy-page p,
-.policy-page li {
+.cookie-policy-page p,
+.cookie-policy-page li {
   color: #555;
   font-size: 15px;
   line-height: 1.8;
 }
 
-.policy-page ul {
+.cookie-policy-page p {
+  margin: 0 0 16px;
+}
+
+.cookie-policy-page ul {
   padding-left: 25px;
   margin: 12px 0 20px;
 }
 
-.policy-page a {
+.cookie-policy-page li {
+  margin-bottom: 8px;
+}
+
+.cookie-policy-page a {
   color: #333;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-.policy-page a:hover {
+.cookie-policy-page a:hover {
   color: #777;
 }
+
+
+/* ======================================================
+   COOKIE POLICY NAVIGATION
+====================================================== */
+
+.cookie-policy-layout .navigation {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.cookie-policy-layout .navigation__links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  width: max-content;
+  min-width: 100%;
+  height: 100%;
+  padding-left: 25px;
+  padding-right: 25px;
+  box-sizing: border-box;
+}
+
+
+/* ======================================================
+   COOKIE POLICY MOBILE LAYOUT
+====================================================== */
+
+@media (max-width: 650px) {
+  .cookie-policy-page {
+    padding: 25px 12px 45px;
+  }
+
+  .cookie-policy-page__content {
+    padding: 28px 22px;
+  }
+
+  .cookie-policy-page h1 {
+    font-size: 28px;
+  }
+
+  .cookie-policy-page h2 {
+    margin-top: 27px;
+    font-size: 19px;
+  }
+
+  .cookie-policy-layout .navigation__links {
+    gap: 25px;
+  }
+}
+
+/* ======================================================
+   COOKIE NOTICE
+====================================================== */
+
+.cookie-notice {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  width: calc(100% - 40px);
+  max-width: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+}
+
+.cookie-notice__text p {
+  margin: 0;
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cookie-notice__text a {
+  color: #292929;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cookie-notice__button {
+  flex-shrink: 0;
+  padding: 9px 17px;
+  border: none;
+  border-radius: 4px;
+  background: #292929;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.cookie-notice__button:hover {
+  background: #555555;
+}
+
+@media (max-width: 650px) {
+  .cookie-notice {
+    left: 12px;
+    bottom: 12px;
+    width: calc(100% - 24px);
+    gap: 12px;
+    padding: 13px;
+  }
+}
+
+
 
 /* ======================================================
    COOKIE NOTICE

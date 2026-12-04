@@ -13,7 +13,7 @@ const navigation = [
 
 export default function PrivacyPolicy() {
   return (
-    <main>
+    <main className="privacy-policy-layout">
       {/* HEADER / BANNER */}
       <header className="site-header">
         <div className="brand">
@@ -29,13 +29,7 @@ export default function PrivacyPolicy() {
 
       {/* NAVIGATION */}
       <nav className="navigation">
-        <div
-          className="navigation__links"
-          style={{
-            paddingLeft: "25px",
-            paddingRight: "25px",
-          }}
-        >
+        <div className="navigation__links">
           {navigation.map((item) => (
             <a key={item.name} href={item.href}>
               {item.name}
@@ -45,11 +39,11 @@ export default function PrivacyPolicy() {
       </nav>
 
       {/* PRIVACY POLICY CONTENT */}
-      <div className="policy-page">
-        <div className="policy-page__content">
+      <div className="privacy-policy-page">
+        <div className="privacy-policy-page__content">
 
           <h1>Privacy Policy</h1>
-          <p className="policy-page__updated">
+          <p className="privacy-policy-page__updated">
             Last updated: 4 December 2026
           </p>
 

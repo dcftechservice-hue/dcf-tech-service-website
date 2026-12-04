@@ -13,8 +13,9 @@ const navigation = [
 
 export default function CookiePolicy() {
   return (
-    <>
-      {/* HEADER AND NAVIGATION */}
+    <div className="cookie-policy-layout">
+
+      {/* HEADER */}
       <header className="site-header">
         <div className="brand">
           <a href="/" aria-label="Go to homepage">
@@ -27,14 +28,9 @@ export default function CookiePolicy() {
         </div>
       </header>
 
+      {/* NAVIGATION */}
       <nav className="navigation">
-        <div
-          className="navigation__links"
-          style={{
-            paddingLeft: "25px",
-            paddingRight: "25px",
-          }}
-        >
+        <div className="navigation__links">
           {navigation.map((item) => (
             <a key={item.name} href={item.href}>
               {item.name}
@@ -44,10 +40,12 @@ export default function CookiePolicy() {
       </nav>
 
       {/* COOKIE POLICY CONTENT */}
-      <main className="policy-page">
-        <div className="policy-page__content">
+      <main className="cookie-policy-page">
+        <div className="cookie-policy-page__content">
+
           <h1>Cookie Policy</h1>
-          <p className="policy-page__updated">
+
+          <p className="cookie-policy-page__updated">
             Last updated: 4 December 2026
           </p>
 
@@ -129,8 +127,10 @@ export default function CookiePolicy() {
             </a>
           </p>
           <p>Business: DCF Tech Service</p>
+
         </div>
       </main>
-    </>
+
+    </div>
   );
 }
