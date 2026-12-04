@@ -60,16 +60,26 @@ export default function Footer() {
 
           <ul>
             <li>
-              <a href="/Socials">Facebook</a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61596404820462"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Facebook
+              </a>
             </li>
 
             <li>
-              <a href="/Socials">TikTok</a>
+              <a
+                href="https://www.tiktok.com/@dcf.tech.service"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                TikTok
+              </a>
             </li>
 
-            <li>
-              <a href="/Socials">All Social Media</a>
-            </li>
+            <li><a href="/Socials">All Social Media</a></li>
           </ul>
         </div>
 

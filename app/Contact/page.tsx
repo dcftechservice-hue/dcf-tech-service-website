@@ -36,7 +36,7 @@ const contactDetails = [
     value: "DCFTECHSERVICE",
     description:
       "Follow our Facebook page for updates and other information.",
-    href: "", // Add your Facebook page URL here.
+    href: "https://www.facebook.com/profile.php?id=61596404820462",
     action: "Visit Facebook",
   },
 ];

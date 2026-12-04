@@ -23,7 +23,7 @@ const socialAccounts = [
     description:
       "Our main social media platform. Follow us on Facebook for updates, news, services and other information from DCF Tech Service.",
     username: "DCF Tech Service",
-    url: "", // Add your Facebook page URL here.
+    url: "https://www.facebook.com/profile.php?id=61596404820462",
     featured: true,
     status: "Main Platform",
   },
@@ -32,7 +32,7 @@ const socialAccounts = [
     description:
       "Follow us on TikTok for additional content, updates and technology-related posts.",
     username: "DCF Tech Service",
-    url: "", // Add your TikTok profile URL here.
+    url: "https://www.tiktok.com/@dcf.tech.service",
     featured: false,
     status: "Also Active",
   },
