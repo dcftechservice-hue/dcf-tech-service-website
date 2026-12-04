@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 import Footer from "./components/Footer";
+import CookieNotice from "./components/CookieNotice";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,6 +32,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
         {/* PAGE CONTENT */}
         {children}
+
+        {/* COOKIE NOTICE */}
+        <CookieNotice />
 
         {/* GLOBAL FOOTER */}
         <Footer />
