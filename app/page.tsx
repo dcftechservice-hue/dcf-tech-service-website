@@ -32,7 +32,7 @@ const homeSections = [
       "Having problems with your device? Find out more about our repair services and how we can help.",
     buttonText: "View Repairs",
     href: "/Repairs",
-    image: "/img/home-repairs.jpg",
+    image: "/img/home-repairs.jpeg",
     imageAlt: "Device repair equipment",
     reverse: true,
   },
